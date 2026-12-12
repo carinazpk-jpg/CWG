@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CWG Music</title>
+  <style>
+    @font-face {
+      font-family: 'OPTIHandelGothic';
+      src: url('OPTIHandelGothic-Light.otf') format('opentype');
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      font-family: 'OPTIHandelGothic', sans-serif;
+    }
+
+    h1 {
+      font-weight: bold;
+    }
+
+    .video-row {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+      flex-wrap: wrap;
+    }
+
+    .video-row iframe {
+      width: 560px;
+      max-width: 100%;
+      aspect-ratio: 16 / 9;
+      border: none;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CWG Music</h1>
+  </header>
+
+  <div class="video-row">
+    <!-- Video 1 -->
+    <iframe 
+      src="https://youtube.com/embed/TL1ifyxEOrI?si=_rJF4BPFnRcGz6-o"
+      title="Eemon Jonglie (Feat Sohan) notun Swapner Daak - Copyright Free Music" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+
+    <!-- Video 2 -->
+    <iframe 
+      src="https://youtube.com/embed/ef2FP6q4Jn8?si=AzSVUzia6MEe-gfx" 
+      title="DJ Tohaan - Chillo [CGW Release]" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+</body>
+</html>
